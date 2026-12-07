@@ -1,0 +1,18 @@
+TB-RENT svetainė – kaip įkelti
+
+Svetainė = index.html + aplankas img (52 nuotraukos). Abu būtini, kitaip nuotraukos nesirodys.
+
+GitHub Pages:
+1. Repozitorijoje: Add file -> Upload files.
+2. Nutempkite index.html ir VISĄ aplanką img (iš viso 54 failai – telpa į GitHub 100 failų ribą).
+3. Commit changes.
+4. Settings -> Pages -> Source: Deploy from a branch -> Branch: main, aplankas / (root) -> Save.
+   Po 1–2 min. svetainė bus adresu https://VARTOTOJAS.github.io/REPOZITORIJA/
+
+Netlify Drop: https://app.netlify.com/drop – nutempkite visą išarchyvuotą aplanką tbrent-svetaine.
+
+Patikrinimas: atidarykite .../img/logo-mark.png – turi rodyti logotipą.
+
+Kur ką keisti (index.html, atidaryti teksto redaktoriumi):
+- Kainos: ieškokite „const priceTable“.   Priekabos, aprašymai, nuotraukos: „const raw“.
+- DUK: „faq:“.   Atsiliepimai: „reviewSlots:“.   Darbo laikas: „Darbo laikas“.
