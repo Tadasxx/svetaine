@@ -42,9 +42,9 @@ details summary{list-style:none}details summary::-webkit-details-marker{display:
 @media (max-width:640px){.hide-m{display:none!important}h1{font-size:40px!important}h2{font-size:30px!important}section>div{padding-top:56px!important;padding-bottom:56px!important}.hero-art{height:280px!important;padding:24px!important}.hdr-phones{width:100%}.hdr-phones a{flex:1 1 0;justify-content:center}.mbar{display:flex!important}footer{padding-bottom:84px}.desk-only{display:none!important}.mob-only{display:flex!important}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 
-.hdr-phones a{white-space:nowrap}@media (max-width:640px){.hdr-phones a{font-size:13px!important;padding:0 10px!important}}@media (min-width:641px) and (max-width:1279px){.hdr-phones{display:none!important}}
+.hdr-phones a{white-space:nowrap}@media (max-width:640px){.hdr-phones a{font-size:13px!important;padding:0 10px!important}}.hdr-phones{display:none!important}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "AutoRental", "name": "TB-RENT", "description": "Priekabų ir mašinų nuoma, priekabų remontas ir smulkūs mašinų darbai Rokuose, prie Kauno.", "image": "img/logo-full.png", "email": "tbrentinfo@gmail.com", "telephone": ["+37061524433", "+37065782622"], "address": {"@type": "PostalAddress", "streetAddress": "Igliškėlių g. 26", "addressLocality": "Rokai", "addressRegion": "Kauno r.", "addressCountry": "LT"}, "hasMap": "https://maps.app.goo.gl/bm5hMMFkFFqn9pPV7", "sameAs": ["https://www.facebook.com/profile.php?id=61575516418153"], "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "08:00", "closes": "22:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Saturday", "Sunday"], "opens": "08:00", "closes": "21:00"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "AutoRental", "name": "TB-RENT", "description": "Priekabų ir mašinų nuoma, priekabų remontas ir smulkūs mašinų darbai Rokuose, prie Kauno.", "image": "img/logo-full.png", "email": "tbrentinfo@gmail.com", "telephone": ["+37061524433", "+37065782622"], "address": {"@type": "PostalAddress", "streetAddress": "Igliškėlių g. 26", "addressLocality": "Rokai", "addressRegion": "Kauno r.", "addressCountry": "LT"}, "hasMap": "https://maps.app.goo.gl/bm5hMMFkFFqn9pPV7", "sameAs": ["https://www.facebook.com/profile.php?id=61575516418153"], "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "08:00", "closes": "21:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Saturday", "Sunday"], "opens": "08:00", "closes": "20:00"}]}</script>
 </head>
 <body>
 <template id="tpl">
@@ -836,7 +836,7 @@ class Component extends DCLogic {
         { q: 'Kas atsako už gedimus kelionės metu?', a: 'Jei gedimą ar žalą kelionės metu sukelia klientas, už jį atsako klientas. Prieš išvažiuodami apžiūrėkite priekabą ir pasakykite, jei kas nors kelia abejonių.' },
         { q: 'Kokios vairuotojo kategorijos reikia?', a: 'Daugumai mūsų priekabų ir mašinų pakanka B kategorijos. Kai kurioms didesnėms priekaboms reikia BE kategorijos – tai visada pažymėta prie kiekvienos priekabos.' },
         { q: 'Ko reikia norint išsinuomoti?', a: 'Galiojančio vairuotojo pažymėjimo su tinkama kategorija ir asmens dokumento.' },
-        { q: 'Kada galima atsiimti ir grąžinti?', a: 'Kiekvieną dieną: darbo dienomis 8:00–22:00, savaitgaliais 8:00–21:00, adresu Igliškėlių g. 26, Rokai.' },
+        { q: 'Kada galima atsiimti ir grąžinti?', a: 'Kiekvieną dieną: darbo dienomis 8:00–21:00, savaitgaliais 8:00–20:00, adresu Igliškėlių g. 26, Rokai.' },
         { q: 'Ar galima išsinuomoti savaitgaliui?', a: 'Taip, dirbame ir savaitgaliais. Priekabą ar mašiną geriausia rezervuoti iš anksto telefonu, WhatsApp ar Viber.' },
         { q: 'Kuo skiriasi diena nuo paros?', a: 'Diena – nuo atsiėmimo iki mūsų užsidarymo tą pačią dieną. Para – 24 valandos nuo atsiėmimo: pavyzdžiui, paėmę 15:00, grąžinate kitą dieną 15:00.' },
         { q: 'O jei vėluosiu grąžinti?', a: 'Kažkas nutiko ir nespėjate? Praneškite mums. Už kiekvieną pavėluotą valandą nuo sutarto laiko taikomas 5 € mokestis.' },
@@ -870,7 +870,7 @@ class Component extends DCLogic {
         { label: 'El. paštas', value: 'tbrentinfo@gmail.com', href: 'mailto:tbrentinfo@gmail.com', icon: 'M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2zm18 2-10 7L2 6' },
         { label: 'Adresas', value: 'Igliškėlių g. 26, Rokai', href: 'https://maps.app.goo.gl/bm5hMMFkFFqn9pPV7', icon: 'M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0zm-8-3a3 3 0 1 0 0 6 3 3 0 0 0 0-6z' },
         { label: 'Messenger', value: 'TbRent', href: 'https://www.facebook.com/profile.php?id=61575516418153', icon: 'M21 11.5a8.4 8.4 0 0 1-12.6 7.3L3 21l2.2-5.4A8.5 8.5 0 1 1 21 11.5zM7 14l3.5-3.5 3 2.5L17 9' },
-        { label: 'Darbo laikas', value: 'Pr–Pn 8:00–22:00 · Š–S 8:00–21:00', href: 'tel:+37061524433', icon: 'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zm0 4v5l3 2' }
+        { label: 'Darbo laikas', value: 'Pr–Pn 8:00–21:00 · Š–S 8:00–20:00', href: 'tel:+37061524433', icon: 'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zm0 4v5l3 2' }
       ]
     };
   }
